@@ -366,10 +366,7 @@ document.getElementById("guests").max = hallCapacity;
             document.getElementById("hiddenHallName").value = hall;
             document.getElementById("hallId").value = hallId;
 
-            document.getElementById("amount").value =
-                "₹" + hallPrice.toLocaleString("en-IN");
-
-            document.getElementById("totalAmount").value = hallPrice;
+           updateBookingAmount();
 
         })
         .catch(error => {
